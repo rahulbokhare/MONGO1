@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Chat</title>
+</head>
+<body>
+    <a href="http://localhost:8080/chats">Go back</a>
+    <h2>Create New Chat</h2>
+    <form action="/chats" method="post" >
+        <label for="from">from :</label>
+        <input type="text" name="from" required>
+        <br>
+        <br>
+        <label for="To">To :</label>
+        <input type="text" name="to" required>
+        <br>
+        <br>
+        <label for="msg">Write message here</label>
+        <br>
+        <textarea name="msg" cols="45" rows="6" id="msg"></textarea>
+        <br>
+        <br>
+        <button>Submit form</button>
+    </form>
+</body>
+</html>

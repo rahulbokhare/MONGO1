@@ -1,0 +1,19 @@
+.chatBox{
+    background-color: aliceblue;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 10px;
+    border-radius: 1rem;
+    display: inline-block;
+    margin-left: 10px;
+}
+.msg{
+    background-color: dodgerblue;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 15px;
+}
+
+h1{
+    color: maroon;
+}
